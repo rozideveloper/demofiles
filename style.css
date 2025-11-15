@@ -1,0 +1,10 @@
+p{
+    color: red;
+    background-color: black;
+}
+button{
+    background-color: dodgerblue;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+}
